@@ -1,7 +1,5 @@
 exa-py
-tinyfish
 browserbase
-pydantic
 python-dotenv
 pandas
 openpyxl
