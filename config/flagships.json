@@ -1,0 +1,1310 @@
+{
+ "_note": "Flagship knee/joint product per brand on Amazon India. Picked by the agent from Exa search titles on 2026-12-01 (rule: the brand's own joint-support product, main formula). NOT yet confirmed by the client. null = no joint product found by Exa; next step is an Amazon search with the logged-in browser.",
+ "amazon_in": {
+  "1": {
+   "asin": "B0FLQFNQDS",
+   "title": "Zanskar Joint Support Supplement (60 Tablets)"
+  },
+  "2": {
+   "asin": "B0CN1GSQLD",
+   "title": "Carbamide Forte Glucosamine & Chondroitin MSM 3900mg"
+  },
+  "3": {
+   "asin": "B0HQNZQGLS",
+   "title": "N&T Triple Action Joint Formula | Joint, Muscle & Cartilage Support",
+   "found_by": "amazon.in search 'Nature and Thought joint' 2026-12-01; byline 'Visit the Nature & Thought Store'"
+  },
+  "4": {
+   "asin": "B07RJY49C6",
+   "title": "TrueBasics Advanced Joint Strength with UC-II Collagen 40mg, 30 Capsules"
+  },
+  "5": {
+   "asin": "B09KLQM9WF",
+   "title": "Nveda Joint Support Tablets (Collagen Type 2, Glucosamine, MSM, Calcium)"
+  },
+  "7": {
+   "asin": "B091NDBGVK",
+   "title": "HK Vitals Joint Support"
+  },
+  "8": {
+   "asin": "B07DRFMQQP",
+   "title": "Kapiva Artho Sure Juice 1L (joint pain, Ayurvedic)"
+  },
+  "11": {
+   "asin": "B0GM7KSFT6",
+   "title": "Neuherbs Glucosamine Plus 1500mg - 60 Tablets| Glucosamine Chondroitin MSM with Hyaluronic Acid, Vitamin C & K2-7 | Helps Joint Pain Relief, Cartilage Repair, Knee Support & Mobility",
+   "found_by": "amazon.in search 'Neuherbs joint' 2026-12-01; byline 'Visit the Neuherbs Store'; only Neuherbs glucosamine/joint SKU in results"
+  },
+  "12": {
+   "asin": "B07X2SSCCZ",
+   "title": "HealthyHey Nutrition Glucosamine Chondroitin and MSM, 90 Capsules"
+  },
+  "16": {
+   "asin": "B08Z7N3JDK",
+   "title": "Himalayan Organics Veg Glucosamine Tablets with Vitamin D3"
+  },
+  "23": {
+   "asin": "B09Z99PSB3",
+   "title": "Pure Nutrition Vegan Glucosamine MSM with Boswellia"
+  }
+ },
+ "amazon_listings": {
+  "1": [
+   {
+    "asin": "B0FLQFNQDS",
+    "title": "Zanskar Joint Support Supplement (60 Tablets) | 100% Veg - Glucosamine, Chondroitin, MSM, Collagen & Curcumin (4500mg) | Supports Joint Comfort, Flexibility & Mobility",
+    "amazon_written_count": 157,
+    "amazon_ratings_count": null,
+    "role": "flagship",
+    "found_by": "Zanskar Health joint",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:13:14.230266+00:00"
+   },
+   {
+    "asin": "B0FLQGLBX6",
+    "title": "Zanskar Joint Support Supplement (30 Tablets) | 100% Veg - Glucosamine, Chondroitin, MSM, Collagen & Curcumin (4500mg) | Supports Joint Comfort, Flexibility & Mobility",
+    "amazon_written_count": 157,
+    "amazon_ratings_count": null,
+    "role": "other_seller_or_pack",
+    "found_by": "Zanskar Health",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:15:11.698922+00:00"
+   },
+   {
+    "asin": "B0DCZKC557",
+    "title": "Zanskar Advanced Pain Healing Oil - 100 ml | Triple-Action Relief from Back Pain, Knee Pain, Inflammation | Natural Ayurvedic Formula - Black Sesame, Ginger & Eucalyptus | Fast-Absorbing & Non-Greasy (Pack of 1)",
+    "amazon_written_count": 83,
+    "amazon_ratings_count": null,
+    "role": "other_joint_sku",
+    "found_by": "Zanskar Health joint",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:14:26.539992+00:00"
+   },
+   {
+    "asin": "B0GCSDQQ1X",
+    "title": "Zanskar Advanced Bone Health Tablet (30 Tablets) | Calcium, Vitamin D3, Vitamin K2, Collagen, Magnesium & Zinc (1200mg) | 100% Veg | Bone Health and Joint Support",
+    "amazon_written_count": 57,
+    "amazon_ratings_count": null,
+    "role": "other_seller_or_pack",
+    "found_by": "Zanskar Health joint",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:13:24.288887+00:00"
+   },
+   {
+    "asin": "B0GCNFQ1Z1",
+    "title": "Zanskar Advanced Bone Health Tablet (60 Tablets) | Calcium, Vitamin D3, Vitamin K2, Collagen, Magnesium & Zinc (1200mg) | 100% Veg | Bone Health and Joint Support",
+    "amazon_written_count": 57,
+    "amazon_ratings_count": null,
+    "role": "other_seller_or_pack",
+    "found_by": "Zanskar Health joint",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:13:33.591634+00:00"
+   },
+   {
+    "asin": "B0GCSF3J5B",
+    "title": "Zanskar Advanced Bone Health Tablet (90 Tablets) | Calcium, Vitamin D3, Vitamin K2, Collagen, Magnesium & Zinc (1200mg) | 100% Veg | Bone Health and Joint Support",
+    "amazon_written_count": 57,
+    "amazon_ratings_count": null,
+    "role": "other_seller_or_pack",
+    "found_by": "Zanskar Health joint",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:13:41.294385+00:00"
+   },
+   {
+    "asin": "B0FD4GFM3W",
+    "title": "Zanskar Advanced Pain Healing Cream (Pack of 2) | Deep Relief from Back Pain, Knee Pain, Neck Pain, Shoulder Pain & Sprains | Natural Ingredients - Vitamin B6, MSM, Arnica, Boswellia | 2x50 g",
+    "amazon_written_count": 39,
+    "amazon_ratings_count": null,
+    "role": "other_joint_sku",
+    "found_by": "Zanskar Health joint",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:14:08.536185+00:00"
+   },
+   {
+    "asin": "B0FD7KY1YV",
+    "title": "Zanskar Joint Pain Combo - Pain Healing Oil (100ml) & Pain Healing Cream (50g) | Natural Bio-active Ingredients | Effective for Knee Pain, Back Pain, Neck Pain and Shoulder Inflammation",
+    "amazon_written_count": 14,
+    "amazon_ratings_count": null,
+    "role": "other_joint_sku",
+    "found_by": "Zanskar Health joint",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:13:59.632809+00:00"
+   }
+  ],
+  "2": [
+   {
+    "asin": "B0CN1GSQLD",
+    "title": "Carbamide Forte Glucosamine & Chondroitin MSM - Joint Support Supplement with Vitamins - 3900mg Per Serving – 10 Tablets",
+    "amazon_written_count": 261,
+    "amazon_ratings_count": null,
+    "role": "flagship",
+    "found_by": "existing flagship config",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:17:39.431336+00:00"
+   },
+   {
+    "asin": "B0GTQ1P9JF",
+    "title": "Carbamide Forte Glucosamine Tablets For Joint Support Supplement with Collagen & Glucosamine Chondroitin MSM | Joint Cartilage Support & Muscle Health | Joint Pain Tablets - 90",
+    "amazon_written_count": 15,
+    "amazon_ratings_count": null,
+    "role": "other_seller_or_pack",
+    "found_by": "Carbamide Forte joint",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:16:52.483707+00:00"
+   },
+   {
+    "asin": "B0GTR1Q2XN",
+    "title": "Carbamide Forte Glucosamine Tablets For Joint Support Supplement with Collagen & Glucosamine Chondroitin MSM | Joint Cartilage Support & Muscle Health | Joint Pain - 10 Tablets",
+    "amazon_written_count": 6,
+    "amazon_ratings_count": null,
+    "role": "other_seller_or_pack",
+    "found_by": "Carbamide Forte joint",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:16:44.503893+00:00"
+   },
+   {
+    "asin": "B08GSLM6YC",
+    "title": "Carbamide Forte Joint Support Supplement for Adults with Glucosamine 1600mg Per Serving with Chondroitin, Boswellia, Turmeric & Ginger- Tablets 60 Count",
+    "amazon_written_count": 164,
+    "amazon_ratings_count": null,
+    "role": "other_joint_sku",
+    "found_by": "Carbamide Forte knee pain",
+    "read_state": "ok",
+    "read_at": "2026-12-02T18:50:23.150621+00:00",
+    "found_round": 5
+   },
+   {
+    "asin": "B0GVJ3P2VY",
+    "title": "Carbamide Forte Glucosamine Tablets For Joint Support Supplement with Vitamin D3 & Glucosamine Chondroitin MSM | Joint Cartilage Support & Muscle Health | Joint Support Tablets - 60",
+    "amazon_written_count": 63,
+    "amazon_ratings_count": null,
+    "role": "other_joint_sku",
+    "found_by": "Carbamide Forte knee pain",
+    "read_state": "ok",
+    "read_at": "2026-12-02T18:50:32.423952+00:00",
+    "found_round": 5
+   }
+  ],
+  "3": [
+   {
+    "asin": "B0HQNZQGLS",
+    "title": "N&T Triple Action Joint Formula | Joint, Muscle & Cartilage Support | Clinically Validated Ingredients - UC-II® Collagen, Aflapin® Boswellia & TurmXTRA® Curcumin | 1-a-Day | 30 Caps Pouch",
+    "amazon_written_count": 29,
+    "amazon_ratings_count": null,
+    "role": "flagship",
+    "found_by": "existing flagship config",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:18:47.634721+00:00"
+   }
+  ],
+  "4": [
+   {
+    "asin": "B07RJY49C6",
+    "title": "TrueBasics Advanced Joint Strength with UC-II Collagen 40mg, 30 Capsules | For Joint Strength, Flexibility & Mobility",
+    "amazon_written_count": 18,
+    "amazon_ratings_count": null,
+    "role": "flagship",
+    "found_by": "existing flagship config",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:19:12.999804+00:00"
+   },
+   {
+    "asin": "B07FKVHMDC",
+    "title": "TrueBasics Joint Ease, 90 Tablets | With 1500mg Glucosamine, 1200mg Chondroitin, Boswellin | For Joint Pain, Bone & Muscle Strength",
+    "amazon_written_count": 74,
+    "amazon_ratings_count": null,
+    "role": "other_joint_sku",
+    "found_by": "TrueBasics knee pain",
+    "read_state": "ok",
+    "read_at": "2026-12-02T18:57:19.035699+00:00",
+    "found_round": 5
+   }
+  ],
+  "5": [
+   {
+    "asin": "B09KLQM9WF",
+    "title": "Nveda Joint Support Tablets for Men & Women | Collagen Type 2, Glucosamine, MSM & Calcium | Joint Pain Relief, Cartilage Support, Joint Mobility & Arthritis Support Supplement | 60 Tablets",
+    "amazon_written_count": 246,
+    "amazon_ratings_count": null,
+    "role": "flagship",
+    "found_by": "existing flagship config",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:19:48.147679+00:00"
+   }
+  ],
+  "6": [
+   {
+    "asin": "B0CV3LTPVP",
+    "title": "Tata 1mg Joint Support Advanced Tablet with Glucosamine, MSM, & Chondroitin, For Men & Women, Pack of 60 Tablets",
+    "amazon_written_count": 79,
+    "amazon_ratings_count": null,
+    "role": "flagship",
+    "found_by": "Tata 1mg joint",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:20:30.457814+00:00"
+   },
+   {
+    "asin": "B0G7J4M7PY",
+    "title": "TATA 1mg Joint Support Advanced Tablet with Glucosamine, MSM, & Chondroitin, For Men & Women, Pack of 60 Tablets",
+    "amazon_written_count": 1,
+    "amazon_ratings_count": null,
+    "role": "other_joint_sku",
+    "found_by": "Tata 1mg joint",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:20:39.984895+00:00"
+   },
+   {
+    "asin": "B0G7JTBQDG",
+    "title": "TATA 1mg Glucosamine HCL 1500mg Tablets With Collagen, Boswellia, Rosehip & Arginine - 60 Tablets | For Joint Support & Knee Pain | Supplement For Men & Women | Non-GMO & Soy-Free",
+    "amazon_written_count": 1,
+    "amazon_ratings_count": null,
+    "role": "other_joint_sku",
+    "found_by": "Tata 1mg joint",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:20:58.146552+00:00"
+   }
+  ],
+  "7": [
+   {
+    "asin": "B091NDBGVK",
+    "title": "hk vitals Glucosamine + Chondroitin & MSM, 90 Tablets | 3750mg with Collagen & Vitamin D3 | Supports Bone & Joint Health",
+    "amazon_written_count": 80,
+    "amazon_ratings_count": null,
+    "role": "flagship",
+    "found_by": "HK Vitals joint",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:21:47.876125+00:00"
+   },
+   {
+    "asin": "B0GN634GH1",
+    "title": "hk vitals Calcium + Vitamin D3 Supplement, 90 Tablets | With Magnesium & Zinc | Supports Strong Bones & Joint Health",
+    "amazon_written_count": 0,
+    "amazon_ratings_count": null,
+    "role": "other_joint_sku",
+    "found_by": "HK Vitals joint",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:22:29.178083+00:00"
+   }
+  ],
+  "8": [
+   {
+    "asin": "B07DRFMQQP",
+    "title": "Kapiva Artho Sure Juice, 1L | Joint Pain Relief | Ashwagandha, Rasna, Kutki, Guduchi And Other Herbs",
+    "amazon_written_count": 141,
+    "amazon_ratings_count": null,
+    "role": "flagship",
+    "found_by": "existing flagship config",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:23:06.999126+00:00"
+   }
+  ],
+  "9": [
+   {
+    "asin": "B087PMJN2V",
+    "title": "Cartigen 1500 - Strip of 15 Tablets",
+    "amazon_written_count": 0,
+    "amazon_ratings_count": null,
+    "role": "flagship",
+    "found_by": "Pharmed - Cartigen",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:24:09.125680+00:00"
+   },
+   {
+    "asin": "B0B25QY1RJ",
+    "title": "Cartigen Pro - Strip of 10 Tablets",
+    "amazon_written_count": 2,
+    "amazon_ratings_count": null,
+    "role": "other_joint_sku",
+    "found_by": "Pharmed - Cartigen joint",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:23:32.649580+00:00"
+   },
+   {
+    "asin": "B08NZNP4DH",
+    "title": "Cartigen Forte + - Blister Pack of 10 Tablets",
+    "amazon_written_count": 2,
+    "amazon_ratings_count": null,
+    "role": "other_joint_sku",
+    "found_by": "Pharmed - Cartigen joint",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:23:52.084623+00:00"
+   },
+   {
+    "asin": "B088GCR2Z8",
+    "title": "Cartigen-Duo - Strip of 10 Tablets",
+    "amazon_written_count": 0,
+    "amazon_ratings_count": null,
+    "role": "other_joint_sku",
+    "found_by": "Pharmed - Cartigen joint",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:23:42.787834+00:00"
+   },
+   {
+    "asin": "B09SQK9L1J",
+    "title": "CARTIGEN - Bottle of 30 Capsules",
+    "amazon_written_count": 0,
+    "amazon_ratings_count": null,
+    "role": "other_joint_sku",
+    "found_by": "Pharmed - Cartigen joint",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:24:00.430669+00:00"
+   },
+   {
+    "asin": "B087DH4GRK",
+    "title": "Cartigen DN - Strip of 10 Tablets",
+    "amazon_written_count": 0,
+    "amazon_ratings_count": null,
+    "role": "other_joint_sku",
+    "found_by": "Pharmed - Cartigen",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:24:17.195229+00:00"
+   }
+  ],
+  "10": [
+   {
+    "asin": "B0HPG1WJK7",
+    "title": "Jointace Trio Capsules with Native Undenatured Collagen Type II, Mobilee (Sodium Hyaluronate) & Aflapin Boswellia Serrata Extract, Joint Health Supplement, (10 Capsules)",
+    "amazon_written_count": 0,
+    "amazon_ratings_count": null,
+    "role": "flagship",
+    "found_by": "Meyer - Jointace joint",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:25:26.306133+00:00"
+   },
+   {
+    "asin": "B0CHJ5Y3ZZ",
+    "title": "Jointace C2+ Joint Support 10 Tablets (Monthly Pack) | Per Tablet 1355mg | Collagen Type II, Glucosamine, Rose Hip Extract, Vitamin D & Ginger Extract | With Vitamins & Minerals | Gluten Free",
+    "amazon_written_count": 9,
+    "amazon_ratings_count": null,
+    "role": "other_joint_sku",
+    "found_by": "Meyer - Jointace joint",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:24:45.959763+00:00"
+   },
+   {
+    "asin": "B0CM9KQHVQ",
+    "title": "Jointace C2 Plus Tablets With Collagen 2, Glucosamine, Vitamin D, Rosehip Extract To Provide Joint Support & Strength, Reduce Joint Pain,| Nonvegetarian 10 Tablets (Pack Of 2) (2 STRIP)",
+    "amazon_written_count": 9,
+    "amazon_ratings_count": null,
+    "role": "other_joint_sku",
+    "found_by": "Meyer - Jointace joint",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:24:56.737765+00:00"
+   },
+   {
+    "asin": "B0CG34P58F",
+    "title": "Jointace C2-20 Tablets 2 STRIP (Pack of 2)",
+    "amazon_written_count": 8,
+    "amazon_ratings_count": null,
+    "role": "other_joint_sku",
+    "found_by": "Meyer - Jointace joint",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:25:16.338275+00:00"
+   },
+   {
+    "asin": "B084J1CGWY",
+    "title": "Jointace C2 - Strip of 10 Tablets",
+    "amazon_written_count": 4,
+    "amazon_ratings_count": null,
+    "role": "other_joint_sku",
+    "found_by": "Meyer - Jointace joint",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:25:34.363697+00:00"
+   },
+   {
+    "asin": "B0FB12XKPD",
+    "title": "Jointace Gel 50g | Herbal Aromatic Gel for Joints, Muscles & Back | Glucosamine & Essential Oils | Non-Greasy & Fast Absorbing",
+    "amazon_written_count": 3,
+    "amazon_ratings_count": null,
+    "role": "other_joint_sku",
+    "found_by": "Meyer - Jointace joint",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:25:06.058266+00:00"
+   },
+   {
+    "asin": "B084BF8TJS",
+    "title": "Jointace C2+ - Strip of 10 Tablets",
+    "amazon_written_count": 2,
+    "amazon_ratings_count": null,
+    "role": "other_joint_sku",
+    "found_by": "Meyer Jointace knee pain",
+    "read_state": "ok",
+    "read_at": "2026-12-02T19:09:23.426372+00:00",
+    "found_round": 5
+   },
+   {
+    "asin": "B084BDWJRG",
+    "title": "Jointace 750mg - Strip of 15 Tablets",
+    "amazon_written_count": 1,
+    "amazon_ratings_count": null,
+    "role": "other_joint_sku",
+    "found_by": "round6 search: jointace c2",
+    "read_state": "ok",
+    "read_at": "2026-12-02T22:29:13.080884+00:00",
+    "found_round": 6
+   }
+  ],
+  "11": [
+   {
+    "asin": "B0HFNSFH5R",
+    "title": "Neuherbs Calcium Tablets for Men & Women | True Calcium With Vitamin D3 & Magnesium | Supports Bone, Joint & Muscle Health | 60 Tablets",
+    "amazon_written_count": 0,
+    "amazon_ratings_count": null,
+    "role": "other_seller_or_pack",
+    "found_by": "Neuherbs joint",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:26:13.492195+00:00"
+   },
+   {
+    "asin": "B0BSFS9JY7",
+    "title": "Neuherbs Calcium Tablets for Men & Women | True Calcium With Vitamin D3 & Magnesium | Supports Bone, Joint & Muscle Health | 60 Tablets",
+    "amazon_written_count": 49,
+    "amazon_ratings_count": null,
+    "role": "other_joint_sku",
+    "found_by": "round6 search: neuherbs joint",
+    "read_state": "ok",
+    "read_at": "2026-12-02T22:30:06.814592+00:00",
+    "found_round": 6
+   }
+  ],
+  "12": [
+   {
+    "asin": "B07X2SSCCZ",
+    "title": "HealthyHey Glucosamine Chondroitin MSM Bone & Joint Support, 90 Capsules | 4000 mg combined ingredients per 6-capsule serving, 15 servings, adults, non-vegetarian, contains crustacean",
+    "amazon_written_count": 324,
+    "amazon_ratings_count": null,
+    "role": "flagship",
+    "found_by": "HealthyHey Nutrition joint",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:27:20.280376+00:00"
+   },
+   {
+    "asin": "B09QT3BCGN",
+    "title": "HealthyHey Glucosamine Chondroitin MSM Bone & Joint Support - 300 Capsules | 4000 mg combined ingredients per 6-capsule serving, 50 servings, adults, non-vegetarian, contains crustacean",
+    "amazon_written_count": 18,
+    "amazon_ratings_count": null,
+    "role": "other_seller_or_pack",
+    "found_by": "HealthyHey Nutrition joint",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:27:30.293591+00:00"
+   },
+   {
+    "asin": "B08PFT7149",
+    "title": "HealthyHey Nutrition NTC II Type 2 Collagen, Supports Cartilage and Joints, Pack of 30 Capsules",
+    "amazon_written_count": 33,
+    "amazon_ratings_count": null,
+    "role": "other_joint_sku",
+    "found_by": "HealthyHey Nutrition knee pain",
+    "read_state": "ok",
+    "read_at": "2026-12-02T19:12:53.255016+00:00",
+    "found_round": 5
+   },
+   {
+    "asin": "B09RKK7WWM",
+    "title": "HealthyHey Nutrition JointRelief Collagen Peptide Type 1, 2 & 3 (Hydrolysed) with Glucosamine, Chondroitin, MSM- Support Joint and Cartilage Health - 200g (Orange), 1 Count, 18 Servings",
+    "amazon_written_count": 21,
+    "amazon_ratings_count": null,
+    "role": "other_joint_sku",
+    "found_by": "HealthyHey Nutrition knee pain",
+    "read_state": "ok",
+    "read_at": "2026-12-02T19:12:59.321169+00:00",
+    "found_round": 5
+   },
+   {
+    "asin": "B0BQF7JNPM",
+    "title": "HealthyHey Nutrition Glucosamine + Chondroitin & MSM Powder - Lemon Flavour - 200g",
+    "amazon_written_count": 3,
+    "amazon_ratings_count": null,
+    "role": "other_joint_sku",
+    "found_by": "HealthyHey Nutrition glucosamine",
+    "read_state": "ok",
+    "read_at": "2026-12-02T19:13:05.433354+00:00",
+    "found_round": 5
+   },
+   {
+    "asin": "B07BLVWC1Q",
+    "title": "HealthyHey Nutrition Boswellia Serrata & Curcumin with Bioperine - 60 Vegetable Capsules",
+    "amazon_written_count": 18,
+    "amazon_ratings_count": null,
+    "role": "other_joint_sku",
+    "found_by": "HealthyHey Nutrition chondroitin boswellia",
+    "read_state": "ok",
+    "read_at": "2026-12-02T19:13:10.858695+00:00",
+    "found_round": 5
+   }
+  ],
+  "13": [
+   {
+    "asin": "B07P73GH8C",
+    "title": "GNC TriFlex Fast Acting | 120 Caplets | 7X Better Joint Health | Soothes Painful Joints | Relieves Stiffness | Provides Mobility Support | Formulated In USA | Contains Glucosamine & Chondroitin",
+    "amazon_written_count": 53,
+    "amazon_ratings_count": null,
+    "role": "flagship",
+    "found_by": "existing flagship config",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:28:46.770148+00:00"
+   }
+  ],
+  "14": [
+   {
+    "asin": "B08435NGYD",
+    "title": "Swisse Joint Repair - Highest Glucosamine & Chondroitin Per Serving (3000mg Glucosamine, 1600mg Chondroitin) for Joint Pain & Cartilage Repair – 60 Tablets",
+    "amazon_written_count": 54,
+    "amazon_ratings_count": null,
+    "role": "flagship",
+    "found_by": "existing flagship config",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:29:19.404362+00:00"
+   }
+  ],
+  "15": [
+   {
+    "asin": "B07177N26M",
+    "title": "Chemglass CG-1512-A-06 Series CG-1512-A Heavy Wall Flask, Apollo, Single Neck, 24/40 Outer Joint, 250 mL Capacity",
+    "amazon_written_count": 0,
+    "amazon_ratings_count": null,
+    "role": "other_joint_sku",
+    "found_by": "Apollo Life joint",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:29:46.891677+00:00"
+   },
+   {
+    "asin": "B071FKB4Z9",
+    "title": "Chemglass CG-1512-A-05 Series CG-1512-A Heavy Wall Flask, Apollo, Single Neck, 14/20 Outer Joint, 250 mL Capacity",
+    "amazon_written_count": 0,
+    "amazon_ratings_count": null,
+    "role": "other_joint_sku",
+    "found_by": "Apollo Life joint",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:29:54.578794+00:00"
+   }
+  ],
+  "16": [
+   {
+    "asin": "B08Z7N3JDK",
+    "title": "Vlado’s Himalayan Organics Veg Glucosamine Tablets For Joint Support Supplement with Vitamin D3 & Glucosamine Chondroitin MSM | Joint Cartilage Support & Muscle Health | Joint Support Tablets - 60 Tablets - ( India's first vegetarian Glucosamine formula )",
+    "amazon_written_count": 40,
+    "amazon_ratings_count": null,
+    "role": "flagship",
+    "found_by": "Himalayan Organics joint",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:30:44.225242+00:00"
+   },
+   {
+    "asin": "B08HPJ57ZT",
+    "title": "Vlado’s Himalayan Organics Glucosamine Chondroitin MSM Tablets | Cartilage & Joint Support Supplement | Glucosamine for Joint Relieves Pain and Stiffness I Pure Veg Formula- 120 Vegetarian Tablet",
+    "amazon_written_count": 135,
+    "amazon_ratings_count": null,
+    "role": "other_seller_or_pack",
+    "found_by": "Himalayan Organics joint",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:30:28.460528+00:00"
+   },
+   {
+    "asin": "B0GMW2J84S",
+    "title": "Vlado’s Himalayan Organics Plant Based Joint Support - 10 Veg Tablets",
+    "amazon_written_count": 1,
+    "amazon_ratings_count": null,
+    "role": "other_seller_or_pack",
+    "found_by": "Himalayan Organics joint",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:30:37.104479+00:00"
+   }
+  ],
+  "17": [
+   {
+    "asin": "B006FE0LO0",
+    "title": "Himalaya Shallaki | Pain and inflammation | Tablets 60s | Bone and Joint Wellness",
+    "amazon_written_count": 268,
+    "amazon_ratings_count": null,
+    "role": "flagship",
+    "found_by": "Himalaya Wellness joint",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:31:53.310232+00:00"
+   },
+   {
+    "asin": "B0DQ47XLHC",
+    "title": "Himalaya Shallaki | Pain and inflammation | Tablets 60s | Bone and Joint Wellness (Pack of 2)",
+    "amazon_written_count": 268,
+    "amazon_ratings_count": null,
+    "role": "other_joint_sku",
+    "found_by": "Himalaya Wellness joint",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:32:12.826025+00:00"
+   },
+   {
+    "asin": "B00DJTGMEW",
+    "title": "Himalaya Wellness Pure Herbs Hadjod Bone & Joint Wellness - 60 Tablet",
+    "amazon_written_count": 248,
+    "amazon_ratings_count": null,
+    "role": "other_joint_sku",
+    "found_by": "Himalaya Wellness joint",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:31:46.178293+00:00"
+   },
+   {
+    "asin": "B006FE0NB6",
+    "title": "Himalaya Wellness Pure Herbs Shigru Bone & Joint Wellness - 60 Tablet",
+    "amazon_written_count": 55,
+    "amazon_ratings_count": null,
+    "role": "other_joint_sku",
+    "found_by": "Himalaya Wellness joint",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:32:02.241084+00:00"
+   },
+   {
+    "asin": "B01MY0G7AH",
+    "title": "Himalaya Pure Herbs Hadjod Bone and Joint Wellness Tablet - 60 Tablets",
+    "amazon_written_count": 2,
+    "amazon_ratings_count": null,
+    "role": "other_joint_sku",
+    "found_by": "Himalaya Wellness joint",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:32:22.400210+00:00"
+   },
+   {
+    "asin": "B015E3B4V6",
+    "title": "Himalaya Wellness Shallaki Tablets 250 Mg-60 Tablets",
+    "amazon_written_count": 1,
+    "amazon_ratings_count": null,
+    "role": "other_joint_sku",
+    "found_by": "Himalaya Wellness knee pain",
+    "read_state": "ok",
+    "read_at": "2026-12-02T19:23:42.045302+00:00",
+    "found_round": 5
+   },
+   {
+    "asin": "B0D54D79TY",
+    "title": "Himalaya Turmeric Gummies |Pack of 30 |95% Curcuminoids |Joint health, Antioxidant support |100% Veg",
+    "amazon_written_count": 14,
+    "amazon_ratings_count": null,
+    "role": "other_joint_sku",
+    "found_by": "Himalaya Wellness knee pain",
+    "read_state": "ok",
+    "read_at": "2026-12-02T19:23:47.255581+00:00",
+    "found_round": 5
+   },
+   {
+    "asin": "B001F0R048",
+    "title": "Himalaya Pure Herbs Boswellia, Joint Support, 60 Caplets, (Pack of 2)",
+    "amazon_written_count": 73,
+    "amazon_ratings_count": null,
+    "role": "other_joint_sku",
+    "found_by": "Himalaya Wellness knee pain",
+    "read_state": "ok",
+    "read_at": "2026-12-02T19:24:04.794403+00:00",
+    "found_round": 5
+   },
+   {
+    "asin": "B08218C25L",
+    "title": "Himalaya Wellness Pure Herbs Hadjod Bone & Joint Wellness - 60 Tablet & Himalaya Wellness Pure Herbs Shigru Bone & Joint Wellness - 60 Tablet",
+    "amazon_written_count": 1,
+    "amazon_ratings_count": null,
+    "role": "other_joint_sku",
+    "found_by": "Himalaya Wellness joint",
+    "read_state": "ok",
+    "read_at": "2026-12-02T19:24:24.186587+00:00",
+    "found_round": 5
+   },
+   {
+    "asin": "B08218RH3G",
+    "title": "Himalaya Wellness Pure Herbs Hadjod Bone & Joint Wellness - 60 Tablet | Himalaya Shallaki | Pain and inflammation | Tablets 60s | Bone and Joint Wellness",
+    "amazon_written_count": 1,
+    "amazon_ratings_count": null,
+    "role": "other_joint_sku",
+    "found_by": "Himalaya Wellness joint",
+    "read_state": "ok",
+    "read_at": "2026-12-02T19:24:37.616209+00:00",
+    "found_round": 5
+   },
+   {
+    "asin": "B077S17DMN",
+    "title": "Himalaya Wellness Pure Herbs Shigru Bone & Joint Wellness - 60 Tablet ( Pack Of 5 )",
+    "amazon_written_count": 4,
+    "amazon_ratings_count": null,
+    "role": "other_joint_sku",
+    "found_by": "Himalaya Wellness joint",
+    "read_state": "ok",
+    "read_at": "2026-12-02T19:24:49.030763+00:00",
+    "found_round": 5
+   },
+   {
+    "asin": "B09SV9G9F5",
+    "title": "Himalaya Shallaki - Bottle of 60 Tablets",
+    "amazon_written_count": 2,
+    "amazon_ratings_count": null,
+    "role": "other_joint_sku",
+    "found_by": "Himalaya Wellness chondroitin boswellia",
+    "read_state": "ok",
+    "read_at": "2026-12-02T19:25:47.259660+00:00",
+    "found_round": 5
+   }
+  ],
+  "18": [
+   {
+    "asin": "B085J56LJJ",
+    "title": "Durajoint GM - Strip of 10 Tablets",
+    "amazon_written_count": 0,
+    "amazon_ratings_count": null,
+    "role": "other_joint_sku",
+    "found_by": "Abbott - Durajoint joint",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:33:02.344010+00:00"
+   }
+  ],
+  "19": [
+   {
+    "asin": "B083VFMLNH",
+    "title": "Cartilox - Sachet 10.45gm Powder",
+    "amazon_written_count": 0,
+    "amazon_ratings_count": null,
+    "role": "flagship",
+    "found_by": "Dr. Reddy's - Cartilox",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:33:38.244589+00:00"
+   },
+   {
+    "asin": "B0BLBQBTMF",
+    "title": "Cartilox Go Softgels Capsule 15's",
+    "amazon_written_count": 0,
+    "amazon_ratings_count": null,
+    "role": "other_joint_sku",
+    "found_by": "Dr. Reddy's - Cartilox joint",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:33:31.226382+00:00"
+   }
+  ],
+  "20": [
+   {
+    "asin": "B09ZDLDBT7",
+    "title": "Clagen - Strip of 10 Capsules",
+    "amazon_written_count": 0,
+    "amazon_ratings_count": null,
+    "role": "flagship",
+    "found_by": "existing flagship config",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:34:12.222905+00:00"
+   }
+  ],
+  "21": [
+   {
+    "asin": "B09ZDFYSS9",
+    "title": "Afpin-CL - Strip of 10 Capsules",
+    "amazon_written_count": 0,
+    "amazon_ratings_count": null,
+    "role": "flagship",
+    "found_by": "Zuventus - Afpin CL",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:34:38.520540+00:00"
+   },
+   {
+    "asin": "B0D8BQFJMG",
+    "title": "Afpin Pocket Pen Torch for Doctors - Nurses, Students - Bright Moon Torch for Clinics",
+    "amazon_written_count": 58,
+    "amazon_ratings_count": null,
+    "role": "other_joint_sku",
+    "found_by": "round6 search: afpin",
+    "read_state": "ok",
+    "read_at": "2026-12-02T22:35:20.717837+00:00",
+    "found_round": 6
+   },
+   {
+    "asin": "B08WX2C92K",
+    "title": "AFPIN Cycle 15 in 1 Cycle Tool kit Multi-Purpose Mountain Cycle Repair Tool kit Allen Key Spoke Cycle Tool kit Set All Cycle",
+    "amazon_written_count": 129,
+    "amazon_ratings_count": null,
+    "role": "other_joint_sku",
+    "found_by": "round6 search: afpin",
+    "read_state": "ok",
+    "read_at": "2026-12-02T22:36:22.588762+00:00",
+    "found_round": 6
+   },
+   {
+    "asin": "B0CHJ7C3S7",
+    "title": "AFPIN- jaap Counter - Metal Hand - Tally Counter -with 4 Digit Display- Clicker Counter | Jaap mala Counter | mala jaap Counter | Tasbeeh Misbaha Counter - for naam jaap",
+    "amazon_written_count": 50,
+    "amazon_ratings_count": null,
+    "role": "other_joint_sku",
+    "found_by": "round6 search: afpin",
+    "read_state": "ok",
+    "read_at": "2026-12-02T22:41:22.479126+00:00",
+    "found_round": 6
+   },
+   {
+    "asin": "B0C192DXL9",
+    "title": "AFPIN Premium Metal Folding Portable - Laptop Stand - Non-Slip Base Bracket, 10-17 Inch Laptop for MacBook, HP, Dell, Lenovo & All Other | laptop stand for table | laptop stand for bed Tabletop",
+    "amazon_written_count": 71,
+    "amazon_ratings_count": null,
+    "role": "other_joint_sku",
+    "found_by": "round6 search: afpin",
+    "read_state": "ok",
+    "read_at": "2026-12-02T22:44:51.857961+00:00",
+    "found_round": 6
+   },
+   {
+    "asin": "B09R1RXX1M",
+    "title": "AFPIN Adjustable Hand Gripper Wrist Exerciser Forearm Hand Grip for Gym Stretching Hand strengtheners for Men Women (Multicolor)",
+    "amazon_written_count": 82,
+    "amazon_ratings_count": null,
+    "role": "other_joint_sku",
+    "found_by": "round6 search: afpin",
+    "read_state": "ok",
+    "read_at": "2026-12-02T22:48:43.787732+00:00",
+    "found_round": 6
+   },
+   {
+    "asin": "B0F5QGM43N",
+    "title": "AFPIN- Vegetable Steamer Basket |Premium Stainless Steel- Veggie Steamer Basket |Folding Expandable Steamers- veg steamer basket | vegetablesteamer",
+    "amazon_written_count": 1,
+    "amazon_ratings_count": null,
+    "role": "other_joint_sku",
+    "found_by": "round6 search: afpin",
+    "read_state": "ok",
+    "read_at": "2026-12-02T22:52:39.053024+00:00",
+    "found_round": 6
+   },
+   {
+    "asin": "B0CTYBGKLD",
+    "title": "AFPIN- Rubber Foam- Nunchaku - with Black Handle | nunchaku Rubber | nunchaku Foam - Karate Stick | Karate Equipment",
+    "amazon_written_count": 57,
+    "amazon_ratings_count": null,
+    "role": "other_joint_sku",
+    "found_by": "round6 search: afpin",
+    "read_state": "ok",
+    "read_at": "2026-12-02T22:52:54.870742+00:00",
+    "found_round": 6
+   },
+   {
+    "asin": "B0D2NZMB35",
+    "title": "AFPIN- camping gas stove - Outdoor Stove | camping stove - 2800W- Ultra Light Folding Picnic Cooking Gas Burners Folding Stove With Storage Bag - Emergencey stove",
+    "amazon_written_count": 1,
+    "amazon_ratings_count": null,
+    "role": "other_joint_sku",
+    "found_by": "round6 search: afpin",
+    "read_state": "ok",
+    "read_at": "2026-12-02T22:56:51.635823+00:00",
+    "found_round": 6
+   },
+   {
+    "asin": "B0FVDRH76Z",
+    "title": "AFPIN- Cycle Locks for Bicycle | Cycle Lock | Cycle Lock Number Password | Helmet Lock | Bike Lock | for Men",
+    "amazon_written_count": 6,
+    "amazon_ratings_count": null,
+    "role": "other_joint_sku",
+    "found_by": "round6 search: afpin",
+    "read_state": "ok",
+    "read_at": "2026-12-02T22:57:02.613325+00:00",
+    "found_round": 6
+   },
+   {
+    "asin": "B0F5HNBHQH",
+    "title": "Afpin Stainless Steel pack of 2-225g each- camping gas cylinder - Butane Gas Can - butane gas |for Camping Stove High Pressure- butane gas refill -Flame Portable liquefied - butanegas canister",
+    "amazon_written_count": 5,
+    "amazon_ratings_count": null,
+    "role": "other_joint_sku",
+    "found_by": "round6 search: afpin",
+    "read_state": "ok",
+    "read_at": "2026-12-02T22:59:48.421721+00:00",
+    "found_round": 6
+   },
+   {
+    "asin": "B0CM3PR332",
+    "title": "AFPIN- Digital Finger Counter-Tally Counter -jaap Counter | Jaap mala Counter | mala jaap Counter | Tasbeeh Misbaha Counter-Different Use- for naam jaap -Mantra Jap (Multicolor)",
+    "amazon_written_count": 1,
+    "amazon_ratings_count": null,
+    "role": "other_joint_sku",
+    "found_by": "round6 search: afpin",
+    "read_state": "ok",
+    "read_at": "2026-12-02T23:00:27.504954+00:00",
+    "found_round": 6
+   },
+   {
+    "asin": "B08XLMPL6P",
+    "title": "AFPIN Cycling Mountain Bicycle Cycle Heads Up Stem Riser Adaptor Cycle Handle Extension Cycle Handle Bar Grip Handlebar Extender (Black)",
+    "amazon_written_count": 28,
+    "amazon_ratings_count": null,
+    "role": "other_joint_sku",
+    "found_by": "round6 search: afpin",
+    "read_state": "ok",
+    "read_at": "2026-12-02T23:00:58.286099+00:00",
+    "found_round": 6
+   },
+   {
+    "asin": "B09XF4VN2C",
+    "title": "AFPIN Durable Quality Cycle Bell for Bicycle Ultra-Loud Cycle Horn Trending Kids Cycle Bell",
+    "amazon_written_count": 2,
+    "amazon_ratings_count": null,
+    "role": "other_joint_sku",
+    "found_by": "round6 search: afpin",
+    "read_state": "ok",
+    "read_at": "2026-12-02T23:04:33.724142+00:00",
+    "found_round": 6
+   },
+   {
+    "asin": "B09K48JG5Z",
+    "title": "AFPIN Cycle Lock Anti-Theft Steel Strong Bike Lock Secure Helmet Lock Cycle Locks for Bicycle Cycle Locks for Bicycle with Password Number Multipurpose",
+    "amazon_written_count": 31,
+    "amazon_ratings_count": null,
+    "role": "other_joint_sku",
+    "found_by": "round6 search: afpin",
+    "read_state": "ok",
+    "read_at": "2026-12-02T23:05:04.818435+00:00",
+    "found_round": 6
+   }
+  ],
+  "22": [],
+  "23": [
+   {
+    "asin": "B09Z99PSB3",
+    "title": "Pure Nutrition Glucosamine Tablets For Joint Support Supplement with Boswellia & Glucosamines Chondroitin MSM | Glucosamine Tablets for Joints Cartilage Support & Muscle Health | Joint Pain Tablet | Enhances Bone & Muscle Strength - 60 Veg Tablet",
+    "amazon_written_count": 27,
+    "amazon_ratings_count": null,
+    "role": "flagship",
+    "found_by": "Pure Nutrition joint",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:35:35.599345+00:00"
+   },
+   {
+    "asin": "B0B9GJK7QS",
+    "title": "Pure Nutrition Vegan Glucosamine MSM with Boswellia - 120 Veg Tablets (60x2) | Joint & Cartilage Support | Relieves Pain & Stiffness | Reduces Inflammation | Enhances Bone & Muscle Strength | Plant-Based Joint Health Supplement",
+    "amazon_written_count": 27,
+    "amazon_ratings_count": null,
+    "role": "other_seller_or_pack",
+    "found_by": "Pure Nutrition joint",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:35:42.509096+00:00"
+   },
+   {
+    "asin": "B0B9GNL5L5",
+    "title": "Pure Nutrition Vegan Glucosamine MSM with Boswellia - 180 Veg Tablets (60x3) | Joint & Cartilage Support | Relieves Pain & Stiffness | Reduces Inflammation | Enhances Bone & Muscle Strength | Plant-Based Joint Health Supplement",
+    "amazon_written_count": 27,
+    "amazon_ratings_count": null,
+    "role": "other_seller_or_pack",
+    "found_by": "Pure Nutrition joint",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:35:52.597524+00:00"
+   },
+   {
+    "asin": "B0DN65SX66",
+    "title": "Pure Nutrition Curcumin Supplements with Piperine | Turmeric Supplement for Joint, Immune & Inflammation Support | Curcumin Tablets for Daily Wellness | Anti Inflammation Supplements - 60 Tablets",
+    "amazon_written_count": 22,
+    "amazon_ratings_count": null,
+    "role": "other_seller_or_pack",
+    "found_by": "Pure Nutrition joint",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:36:21.106429+00:00"
+   },
+   {
+    "asin": "B0H2VXYS65",
+    "title": "Pure Nutrition Hadjod Tablets | Joint Support Supplement | Cartilage Hadjod Supplements for Joints, Bone& Mobility Wellness Support | Ayurvedic Formula for Active Lifestyle - 250mg 90 Tabs",
+    "amazon_written_count": 0,
+    "amazon_ratings_count": null,
+    "role": "other_joint_sku",
+    "found_by": "Pure Nutrition joint",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:36:13.394284+00:00"
+   }
+  ],
+  "24": [
+   {
+    "asin": "B074N7X91F",
+    "title": "A TATA Product - Organic India Flexibility Capsules, 60 Capsules | Ayurvedic joint care formula supporting joint comfort and mobility",
+    "amazon_written_count": 28,
+    "amazon_ratings_count": null,
+    "role": "flagship",
+    "found_by": "Organic India joint",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:36:56.344349+00:00"
+   },
+   {
+    "asin": "B081RWV8XS",
+    "title": "A TATA Product - Organic India Flexibility Capsules, 180 Capsules | Supports joint mobility while helping with stiffness, inflammation and muscle comfort",
+    "amazon_written_count": 11,
+    "amazon_ratings_count": null,
+    "role": "other_joint_sku",
+    "found_by": "Organic India joint",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:37:04.310713+00:00"
+   },
+   {
+    "asin": "B07K7RPG9S",
+    "title": "A TATA Product - Organic India Flexibility - 60 Veg Capsules (Pack of 2), Helps Improve Joint Mobility, Reduce Inflammation, Stiffness & Relaxes Muscle Spasm,",
+    "amazon_written_count": 6,
+    "amazon_ratings_count": null,
+    "role": "other_joint_sku",
+    "found_by": "Organic India joint",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:37:12.268557+00:00"
+   },
+   {
+    "asin": "B07PG2GNCZ",
+    "title": "A TATA Product - Organic India Flexibility - 60 Veg Capsules (Pack of 3), Helps Improve Joint Mobility, Reduce Inflammation, Stiffness & Relaxes Muscle Spasm",
+    "amazon_written_count": 1,
+    "amazon_ratings_count": null,
+    "role": "other_joint_sku",
+    "found_by": "Organic India joint",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:37:22.261895+00:00"
+   },
+   {
+    "asin": "B075ZXVKTX",
+    "title": "A TATA Product - Organic India Flexibility - 60 Veg Capsules (Pack of 2), Helps Improve Joint Mobility, Reduce Inflammation, Stiffness & Relaxes Muscle Spasm",
+    "amazon_written_count": 0,
+    "amazon_ratings_count": null,
+    "role": "other_joint_sku",
+    "found_by": "Organic India joint",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:37:32.663686+00:00"
+   }
+  ],
+  "25": [
+   {
+    "asin": "B07MDND775",
+    "title": "Nutrilite Glucosamine HCl with Boswellia",
+    "amazon_written_count": 80,
+    "amazon_ratings_count": null,
+    "role": "other_joint_sku",
+    "found_by": "Amway Nutrilite joint",
+    "read_state": "ok",
+    "read_at": "2026-12-02T11:38:13.861317+00:00"
+   },
+   {
+    "asin": "B07MH4NKDR",
+    "title": "Nutrilite Glucosamine, 120N Tablets",
+    "amazon_written_count": 9,
+    "amazon_ratings_count": null,
+    "role": "other_joint_sku",
+    "found_by": "twister variant of B07MDND775",
+    "read_state": "ok",
+    "read_at": "2026-12-02T22:25:27.164377+00:00",
+    "found_round": 6
+   }
+  ]
+ },
+ "amazon_listings_dropped": [
+  {
+   "rank": 2,
+   "asin": "B0H4VSJKT4",
+   "title": "Carbamide Forte Vitamin D3 60000IU Softgels | Cholecalciferol Vitamin D3 supplement for Bone & Immune Health | D3 60000 IU with Enhanced Abs",
+   "amazon_written_count": 40,
+   "reason": "title is not a joint product (skin/hair/bone/other-use, or no joint word)"
+  },
+  {
+   "rank": 2,
+   "asin": "B0GTPYZTTT",
+   "title": "Carbamide Forte Salmon Omega 3 Fish Oil Capsules | Salmon Fish Oil Omega 3 Capsule 1000mg For Men & Women | Omega3 Fishoil Supplement For Fo",
+   "amazon_written_count": 11,
+   "reason": "title is not a joint product (skin/hair/bone/other-use, or no joint word)"
+  },
+  {
+   "rank": 2,
+   "asin": "B0GTQPD3RB",
+   "title": "Carbamide Forte Calcium And Vitamin D3 Tablets | Calcium Tablet | Calcium Magnesium Zinc Supplement With Vitamin D3 + K2 MK7 To Support Bone",
+   "amazon_written_count": 10,
+   "reason": "title is not a joint product (skin/hair/bone/other-use, or no joint word)"
+  },
+  {
+   "rank": 2,
+   "asin": "B0GTQK3R8R",
+   "title": "Carbamide Forte Triple Strength Omega 3 Fish Oil Capsules Softgel 1400mg | Fish Oil Omega 3 Supplement 900mg For Men & Women | Omega3 Supple",
+   "amazon_written_count": 10,
+   "reason": "title is not a joint product (skin/hair/bone/other-use, or no joint word)"
+  },
+  {
+   "rank": 6,
+   "asin": "B0F293PH7H",
+   "title": "Tata 1mg Calcium + Vitamin D3, Zinc, Magnesium and Alfalfa Tablet Help In Joint Support, Bones Health, Energy Support for Men & Women (Pack ",
+   "amazon_written_count": 229,
+   "reason": "title is not a joint product (skin/hair/bone/other-use, or no joint word)"
+  },
+  {
+   "rank": 6,
+   "asin": "B0BZSTTHV9",
+   "title": "Tata 1mg Senior 50+ Multivitamin & Multimineral Veg Tablet with Calcium for Bone, Skin, Eye, Immunity, Heart & Joints, For Men & Women, Non-",
+   "amazon_written_count": 68,
+   "reason": "title is not a joint product (skin/hair/bone/other-use, or no joint word)"
+  },
+  {
+   "rank": 6,
+   "asin": "B0GQBZ31LL",
+   "title": "Tata 1mg Calcium Magnesium Zinc Tablets | With Vitamin D3 600 IU, K2-7, B12 & Folic Acid | Hadjod & Black Pepper Extract | Bone & Joint Supp",
+   "amazon_written_count": 22,
+   "reason": "title is not a joint product (skin/hair/bone/other-use, or no joint word)"
+  },
+  {
+   "rank": 7,
+   "asin": "B09HHL3QL3",
+   "title": "hk vitals Skin Radiance Marine Collagen Supplement Powder, Orange, 200g | Collagen Peptides with Vitamin C, E | For Youthful & Glowing Skin",
+   "amazon_written_count": 490,
+   "reason": "title is not a joint product (skin/hair/bone/other-use, or no joint word)"
+  },
+  {
+   "rank": 7,
+   "asin": "B0B5TF9SV8",
+   "title": "hk vitals Calcium Magnesium & Zinc + Glucosamine + Chondroitin & MSM | 60 Tablets + 90 Tablets | For Bone, Joint and Flexibility",
+   "amazon_written_count": 3,
+   "reason": "title is not a joint product (skin/hair/bone/other-use, or no joint word)"
+  },
+  {
+   "rank": 7,
+   "asin": "B0GN6NQKQ5",
+   "title": "hk vitals Calcium Magnesium & Zinc, 60 Tablets | With Vitamin D3 | Supports Bone & Joint Health",
+   "amazon_written_count": 1,
+   "reason": "title is not a joint product (skin/hair/bone/other-use, or no joint word)"
+  },
+  {
+   "rank": 7,
+   "asin": "B0F43H8K9Q",
+   "title": "hk vitals Multivitamin Plus Women (30 Tablets) with Hair Rescue Fall, 30 Tablets | Daily Multivitamin for Women | For Energy, Joints, Skin &",
+   "amazon_written_count": 0,
+   "reason": "title is not a joint product (skin/hair/bone/other-use, or no joint word)"
+  },
+  {
+   "rank": 11,
+   "asin": "B0HFNPP2DC",
+   "title": "Neuherbs Deep Sea Omega 3 Fish Oil Capsules 2500mg Triple Strength - Supplement for Heart Brain & Joint Support - No Fishy Burps Lemon Flavo",
+   "amazon_written_count": 2,
+   "reason": "title is not a joint product (skin/hair/bone/other-use, or no joint word)"
+  },
+  {
+   "rank": 11,
+   "asin": "B0HFNL5ZN2",
+   "title": "Neuherbs Deep Sea Omega 3 Fish Oil 30 Softgels Omega 3 Supplement Triple Strength 2500 Mg for Muscle Joints Heart & Cognitive Support No Fis",
+   "amazon_written_count": 1,
+   "reason": "title is not a joint product (skin/hair/bone/other-use, or no joint word)"
+  },
+  {
+   "rank": 11,
+   "asin": "B0HFNP1H9V",
+   "title": "Neuherbs Magnesium Bisglycinate Tablets 1600mg | Chelated High Absorption Form True Magnesium with Zinc & Vitamin C | Supports Sleep Muscle ",
+   "amazon_written_count": 0,
+   "reason": "title is not a joint product (skin/hair/bone/other-use, or no joint word)"
+  },
+  {
+   "rank": 11,
+   "asin": "B0HFNV2WBZ",
+   "title": "Neuherbs Flaxseed Oil Omega 3 6 9 Capsules 1000mg For Men & Women | Cold Pressed Flaxseed Oil Veg Omega-3 Supplement With Vitamin D3 & E | S",
+   "amazon_written_count": 0,
+   "reason": "title is not a joint product (skin/hair/bone/other-use, or no joint word)"
+  },
+  {
+   "rank": 11,
+   "asin": "B0HFNRN9X4",
+   "title": "Neuherbs Mini Deep Sea Omega 3 Fish Oil Capsules 1000mg Supplement | EPA - 360mg DHA - 240mg | With Vitamin E & D3 | Supports Heart Brain Mu",
+   "amazon_written_count": 0,
+   "reason": "title is not a joint product (skin/hair/bone/other-use, or no joint word)"
+  },
+  {
+   "rank": 12,
+   "asin": "B07D3YD7FP",
+   "title": "HealthyHey Collagen Powder for Skin, Hair & Nails, Orange, 200g | 5g Hydrolysed Collagen Types I & III with Hyaluronic Acid, Vitamin C, Biot",
+   "amazon_written_count": 276,
+   "reason": "title is not a joint product (skin/hair/bone/other-use, or no joint word)"
+  },
+  {
+   "rank": 12,
+   "asin": "B07QKDVBVN",
+   "title": "HealthyHey Collagen Powder for Skin, Hair & Nails, Unflavoured, 200g | 5g Hydrolysed Collagen Types I & III with Hyaluronic Acid, Vitamin C,",
+   "amazon_written_count": 116,
+   "reason": "title is not a joint product (skin/hair/bone/other-use, or no joint word)"
+  },
+  {
+   "rank": 12,
+   "asin": "B07P7FZKD1",
+   "title": "HealthyHey Vitamin K2 | 100% Vegetarian & Natural | Vitamin K2 Benefits in Bone Health - 55mcg - 120 Vitamin K27 Capsules",
+   "amazon_written_count": 87,
+   "reason": "title is not a joint product (skin/hair/bone/other-use, or no joint word)"
+  },
+  {
+   "rank": 12,
+   "asin": "B089CWS2NL",
+   "title": "HealthyHey Natural Vitamin D3 + K2 MK-7, Bone Health, 120 Veg Capsules",
+   "amazon_written_count": 52,
+   "reason": "title is not a joint product (skin/hair/bone/other-use, or no joint word)"
+  },
+  {
+   "rank": 13,
+   "asin": "B00028NF84",
+   "title": "GNC Neocell Super Collagen + C Type 1 & 3 - Supports Hair, Skin, Nails, Joints, & Bones (Pack of 120 Tablets)",
+   "amazon_written_count": 458,
+   "reason": "title is not a joint product (skin/hair/bone/other-use, or no joint word)"
+  },
+  {
+   "rank": 16,
+   "asin": "B089KV1P27",
+   "title": "Vlado's Himalayan Organics Calcium Magnesium Zinc Vitamin D3, B12 & K- 120 Vegetarian Tablets I Supplement For Women And Men, For Bone Healt",
+   "amazon_written_count": 577,
+   "reason": "title is not a joint product (skin/hair/bone/other-use, or no joint word)"
+  },
+  {
+   "rank": 16,
+   "asin": "B0DL9XWQD1",
+   "title": "Vlado’s Himalayan Organics Hyaluronic Acid 100mg Supplement - 90 Veg Capsules| Supports Skin Hydration & Collagen Production | Joint Mobilit",
+   "amazon_written_count": 16,
+   "reason": "title is not a joint product (skin/hair/bone/other-use, or no joint word)"
+  },
+  {
+   "rank": 16,
+   "asin": "B0HBC8X2KF",
+   "title": "Vlado's Himalayan Organics Glucosamine Chondroitin MSM with Calcium Magnesium Zinc, Vitamin D3, B12 & K2 | Joint, Cartilage, Bone & Mobility",
+   "amazon_written_count": 0,
+   "reason": "title is not a joint product (skin/hair/bone/other-use, or no joint word)"
+  },
+  {
+   "rank": 17,
+   "asin": "B08HPJ57ZT",
+   "title": "Vlado’s Himalayan Organics Glucosamine Chondroitin MSM Tablets | Cartilage & Joint Support Supplement | Glucosamine for Joint Relieves Pain ",
+   "amazon_written_count": 135,
+   "reason": "same ASIN kept under rank 16 (title names that brand)"
+  },
+  {
+   "rank": 23,
+   "asin": "B0FPQY3V5W",
+   "title": "Pure Nutrition Hyaluronic Acid Tablets for Skin Whitening 200mg | Hyaluronic Acid Supplements Supports Skin Hydration, Joint Health & Connec",
+   "amazon_written_count": 1,
+   "reason": "title is not a joint product (skin/hair/bone/other-use, or no joint word)"
+  },
+  {
+   "rank": 24,
+   "asin": "B074FXP4W8",
+   "title": "A TATA Product - Organic India Turmeric Formula - 60 Veg Capsules (Pack of 2), Natural Anti-Inflammatory, Enhance Immunity, Liver Functions,",
+   "amazon_written_count": 86,
+   "reason": "title is not a joint product (skin/hair/bone/other-use, or no joint word)"
+  },
+  {
+   "rank": 25,
+   "asin": "B00I0WOI8A",
+   "title": "Nutrilite Amway Nutrilite All Plant Protein Powder - 1Kg (Butterscotch)",
+   "amazon_written_count": 453,
+   "reason": "title is not a joint product (skin/hair/bone/other-use, or no joint word)"
+  },
+  {
+   "rank": 25,
+   "asin": "B01M0Q3MGQ",
+   "title": "Nutrilite Alfalfa Calcium Plus 90 N Tablets (Combination Of Calcium, Magnesium & Vitamin D)",
+   "amazon_written_count": 83,
+   "reason": "title is not a joint product (skin/hair/bone/other-use, or no joint word)"
+  },
+  {
+   "rank": 25,
+   "asin": "B071YD51CJ",
+   "title": "Nutrilite Amway Milk Thistle Plus (Pack Of 60 Tablets",
+   "amazon_written_count": 41,
+   "reason": "title is not a joint product (skin/hair/bone/other-use, or no joint word)"
+  },
+  {
+   "rank": 25,
+   "asin": "B0779QM7WT",
+   "title": "Nutrilite Amway Alfalfa Calcium Plus 113 Capsules,1 Count",
+   "amazon_written_count": 32,
+   "reason": "title is not a joint product (skin/hair/bone/other-use, or no joint word)"
+  },
+  {
+   "rank": 25,
+   "asin": "B00I0WOI1W",
+   "title": "Nutrilite Amway Ch Balance 60N Count (Softgels)",
+   "amazon_written_count": 8,
+   "reason": "title is not a joint product (skin/hair/bone/other-use, or no joint word)"
+  }
+ ]
+}

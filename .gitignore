@@ -1,0 +1,29 @@
+# secrets
+.env
+.env.*
+!.env.example
+.venv/
+.browser_profile/
+config/browserbase_context.json
+
+# python
+__pycache__/
+*.pyc
+*.tmp
+
+# data and logs: nothing under data/ is tracked except .gitkeep files
+data/**
+!data/**/
+!data/**/.gitkeep
+
+# local-only material
+archive/
+non  amazon part donw without kiro/
+.kiro/
+PROGRESS.md
+*.xlsx
+*.csv
+*.jsonl
+*.png
+*.jpg
+*.jpeg

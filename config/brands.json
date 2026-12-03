@@ -1,0 +1,49 @@
+{
+  "_note": "priority and effort_group are assumptions of this project, not confirmed by the client. effort_split_pct is the share of research effort per group, not market share.",
+  "effort_split_pct": {
+    "digital_first_nutraceuticals": 50,
+    "pharmaceutical_brands": 15,
+    "pharmacy_private_labels": 15,
+    "traditional_wellness": 10,
+    "international_direct_selling": 10
+  },
+  "brands": [
+    {"rank": 1,  "slug": "zanskar_health",      "name": "Zanskar Health",             "category": "Specialist D2C",              "priority": "up",       "effort_group": "digital_first_nutraceuticals"},
+    {"rank": 2,  "slug": "carbamide_forte",     "name": "Carbamide Forte",            "category": "Pharma-to-D2C",               "priority": "up",       "effort_group": "digital_first_nutraceuticals"},
+    {"rank": 3,  "slug": "nature_and_thought",  "name": "Nature & Thought",           "category": "Science-led D2C",             "priority": "down",     "effort_group": "digital_first_nutraceuticals"},
+    {"rank": 4,  "slug": "truebasics",          "name": "TrueBasics",                 "category": "Premium nutraceutical",       "priority": "up",       "effort_group": "digital_first_nutraceuticals"},
+    {"rank": 5,  "slug": "nveda",               "name": "Nveda",                      "category": "Digital-first nutraceutical", "priority": "up",       "effort_group": "digital_first_nutraceuticals"},
+    {"rank": 6,  "slug": "tata_1mg",            "name": "Tata 1mg",                   "category": "Pharmacy private label",      "priority": "up",       "effort_group": "pharmacy_private_labels"},
+    {"rank": 7,  "slug": "hk_vitals",           "name": "HK Vitals",                  "category": "Mass-market nutraceutical",   "priority": "up",       "effort_group": "digital_first_nutraceuticals"},
+    {"rank": 8,  "slug": "kapiva",              "name": "Kapiva",                     "category": "Ayurveda D2C",                "priority": "up",       "effort_group": "digital_first_nutraceuticals"},
+    {"rank": 9,  "slug": "pharmed_cartigen",    "name": "Pharmed - Cartigen",         "category": "Established pharma",          "priority": "down",     "effort_group": "pharmaceutical_brands"},
+    {"rank": 10, "slug": "meyer_jointace",      "name": "Meyer - Jointace",           "category": "Established pharma",          "priority": "down",     "effort_group": "pharmaceutical_brands"},
+    {"rank": 11, "slug": "neuherbs",            "name": "Neuherbs",                   "category": "Digital-first nutraceutical", "priority": "new",      "effort_group": "digital_first_nutraceuticals"},
+    {"rank": 12, "slug": "healthyhey_nutrition","name": "HealthyHey Nutrition",       "category": "Marketplace-led",             "priority": "new",      "effort_group": "digital_first_nutraceuticals"},
+    {"rank": 13, "slug": "gnc",                 "name": "GNC",                        "category": "International nutraceutical", "priority": "up",       "effort_group": "international_direct_selling"},
+    {"rank": 14, "slug": "swisse",              "name": "Swisse",                     "category": "International nutraceutical", "priority": "up",       "effort_group": "international_direct_selling"},
+    {"rank": 15, "slug": "apollo_life",         "name": "Apollo Life",                "category": "Pharmacy private label",      "priority": "standard", "effort_group": "pharmacy_private_labels"},
+    {"rank": 16, "slug": "himalayan_organics",  "name": "Himalayan Organics",         "category": "Digital-first nutraceutical", "priority": "up",       "effort_group": "digital_first_nutraceuticals"},
+    {"rank": 17, "slug": "himalaya_wellness",   "name": "Himalaya Wellness",          "category": "Traditional wellness",        "priority": "up",       "effort_group": "traditional_wellness"},
+    {"rank": 18, "slug": "abbott_durajoint",    "name": "Abbott - Durajoint",         "category": "Established pharma",          "priority": "standard", "effort_group": "pharmaceutical_brands"},
+    {"rank": 19, "slug": "drreddys_cartilox",   "name": "Dr. Reddy's - Cartilox",     "category": "Established pharma",          "priority": "down",     "effort_group": "pharmaceutical_brands"},
+    {"rank": 20, "slug": "sundyota_clagen",     "name": "Sundyota Numandis - Clagen", "category": "Advanced nutraceutical",      "priority": "down",     "effort_group": "pharmaceutical_brands"},
+    {"rank": 21, "slug": "zuventus_afpin_cl",   "name": "Zuventus - Afpin CL",        "category": "Established pharma",          "priority": "down",     "effort_group": "pharmaceutical_brands"},
+    {"rank": 22, "slug": "mrl_cartioflex",      "name": "MRL Pharma - Cartioflex",    "category": "Advanced nutraceutical",      "priority": "down",     "effort_group": "pharmaceutical_brands"},
+    {"rank": 23, "slug": "pure_nutrition",      "name": "Pure Nutrition",             "category": "Consumer nutraceutical",      "priority": "down",     "effort_group": "digital_first_nutraceuticals"},
+    {"rank": 24, "slug": "organic_india",       "name": "Organic India",              "category": "Traditional wellness",        "priority": "down",     "effort_group": "traditional_wellness"},
+    {"rank": 25, "slug": "amway_nutrilite",     "name": "Amway Nutrilite",            "category": "Direct-selling nutrition",    "priority": "down",     "effort_group": "international_direct_selling"}
+  ],
+  "sources": ["amazon_in", "flipkart", "tata_1mg", "brand_website", "youtube_comments", "instagram_comments"],
+  "positioning_map_hypothesis": {
+    "_note": "priority and effort_group are assumptions of this project, not confirmed by the client. effort_split_pct is the share of research effort per group, not market share.",
+    "axes": {"x": "Clinical-led -> Consumer-led (emotional branding)", "y": "Scientific positioning (up = more scientific)"},
+    "target": "Hapilage ambition: top-right, science + emotion",
+    "plotted": {
+      "Cartigen": "top-left", "Clagen": "top-left",
+      "Nature & Thought": "top-right edge", "TrueBasics": "upper-middle, just above centre line",
+      "GNC": "centre, just below line", "Zanskar": "lower-right",
+      "Carbamide Forte": "lower-middle", "Tata 1mg": "lower-left", "Kapiva": "bottom-right"
+    }
+  }
+}

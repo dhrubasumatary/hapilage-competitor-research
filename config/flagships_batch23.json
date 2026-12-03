@@ -1,0 +1,381 @@
+{
+  "_note": "Flagship picks by the agent from Exa results (2026-12-01). NOT confirmed by the client. Titles are from Exa search; the page title is in data/02_raw/products/. url null = not found; see 'note'.",
+  "6": {
+    "brand": "Tata 1mg",
+    "flagship": "Tata 1mg Joint Support Advanced Tablet (glucosamine, MSM, chondroitin)",
+    "why": "Joint-support SKU that Amazon, 1mg and BigBasket all list as the main formula.",
+    "platforms": {
+      "amazon_in": {
+        "url": "https://www.amazon.in/Support-Advanced-Glucosamine-Chondroitin-Tablets/dp/B0CV3LTPVP",
+        "title_from_exa": "Tata 1mg Joint Support Advanced Tablet with Glucosamine, MSM, & ...",
+        "note": ""
+      },
+      "flipkart": {
+        "url": "https://www.flipkart.com/tata-1mg-glucosamine-hcl-1500-mg-tablets/p/itmdebd651716478",
+        "title_from_exa": "TATA 1mg Glucosamine HCL 1500 mg Tablets Price in India - Buy TATA 1mg Glucosamine HCL 1500 mg Tablets online at Flipkart.com",
+        "note": "different SKU (Glucosamine HCL 1500); Joint Support Advanced not found on Flipkart"
+      },
+      "tata_1mg": {
+        "url": "https://www.1mg.com/otc/joint-support-advanced-tablet-with-glucosamine-msm-chondroitin-by-tata-1mg-otc915176",
+        "title_from_exa": "Joint Support Advanced Tablet with Glucosamine, MSM, & Chondroitin | by Tata 1mg",
+        "note": ""
+      },
+      "brand_website": {
+        "url": null,
+        "title_from_exa": null,
+        "note": "the brand's own site is 1mg.com (see tata_1mg)"
+      }
+    }
+  },
+  "9": {
+    "brand": "Pharmed - Cartigen",
+    "flagship": "Cartigen 1500 Tablet",
+    "why": "Pharmed's glucosamine 1500 mg tablet; the only Cartigen variant listed on Amazon, Flipkart, 1mg and the brand site.",
+    "platforms": {
+      "amazon_in": {
+        "url": "https://www.amazon.in/Cartigen-1500-Blister-Pack-Tablets/dp/B087PMJN2V",
+        "title_from_exa": "Cartigen 1500 - Strip of 15 Tablets - glucosamine sulfate, osteoarthritis ...",
+        "note": ""
+      },
+      "flipkart": {
+        "url": "https://www.flipkart.com/cartigen-1500mg-tablet-30-tab-tablets/p/itmae42f64f2a9e3",
+        "title_from_exa": "Cartigen 1500mg Tablet (30 Tab) Tablets Price in India - Buy Cartigen 1500mg Tablet (30 Tab) Tablets online at Flipkart.com",
+        "note": ""
+      },
+      "tata_1mg": {
+        "url": "https://www.1mg.com/drugs/cartigen-1500-tablet-346621",
+        "title_from_exa": "Cartigen 1500 Tablet",
+        "note": ""
+      },
+      "brand_website": {
+        "url": "https://pharmedlimited.com/joint-and-bone-health/cartigen-1500-tablets.php",
+        "title_from_exa": "Cartigen 1500 Tablets - Pharmed Limited",
+        "note": ""
+      }
+    }
+  },
+  "10": {
+    "brand": "Meyer - Jointace",
+    "flagship": "Jointace Trio Capsules",
+    "why": "Only Jointace variant listed on Amazon, Flipkart and 1mg together.",
+    "platforms": {
+      "amazon_in": {
+        "url": "https://www.amazon.in/Jointace-Undenatured-Hyaluronate-Boswellia-Supplement/dp/B0HPG1WJK7",
+        "title_from_exa": "Jointace Trio Capsules with Native Undenatured Collagen Type II, Mobilee (Sodium Hyaluronate) & Aflapin Boswellia Serrata Extract, Joint Health Supplement, (10 Capsules)",
+        "note": ""
+      },
+      "flipkart": {
+        "url": "https://www.flipkart.com/jointace-trio-capsules-tri-active-formula-support-flexible-joints/p/itm778be8247aa83",
+        "title_from_exa": "Jointace Trio Capsules, Tri Active Formula To Support Flexible Joints Price in India - Buy Jointace Trio Capsules, Tri Active Formula To Support Flexible Joints online at Flipkart.com",
+        "note": ""
+      },
+      "tata_1mg": {
+        "url": "https://www.1mg.com/otc/jointace-trio-capsule-for-pain-relief-supports-flexible-joints-bone-joint-muscle-care-otc533457",
+        "title_from_exa": "Jointace Trio Capsule | For Pain Relief | Supports Flexible Joints | Bone, Joint & Muscle Care",
+        "note": ""
+      },
+      "brand_website": {
+        "url": "https://meyer.co.in/site3/jointace/",
+        "title_from_exa": "Jointace – Meyer Organics Pvt. Ltd.",
+        "note": "brand page for Jointace in general, not Trio only"
+      }
+    }
+  },
+  "13": {
+    "brand": "GNC",
+    "flagship": "GNC Triflex Fast Acting",
+    "why": "GNC India's joint product; on Amazon, Flipkart and 1mg.",
+    "platforms": {
+      "amazon_in": {
+        "url": "https://www.amazon.in/GNC-Triflex-Acting-Supports-Flexibility/dp/B07P73GH8C",
+        "title_from_exa": "GNC TriFlex Fast Acting Joint Health Supplement",
+        "note": ""
+      },
+      "flipkart": {
+        "url": "https://www.flipkart.com/gnc-triflex-fast-acting-supports-joint-health-flexibility/p/itm889f71378108d",
+        "title_from_exa": "GNC Triflex Fast Acting Supports Joint Health and Flexibility Price in India - Buy GNC Triflex Fast Acting Supports Joint Health and Flexibility online at Flipkart.com",
+        "note": ""
+      },
+      "tata_1mg": {
+        "url": "https://www.1mg.com/otc/gnc-triflex-fast-acting-with-glucosamine-boswellia-for-joints-mobility-flexibility-tablet-otc780675",
+        "title_from_exa": "GNC Triflex Fast-Acting with Glucosamine & Boswellia for Joints Mobility & Flexibility | Tablet",
+        "note": ""
+      },
+      "brand_website": {
+        "url": null,
+        "title_from_exa": null,
+        "note": "no India brand site page found by Exa (gnc.com is the US site)"
+      }
+    }
+  },
+  "14": {
+    "brand": "Swisse",
+    "flagship": "Swisse Ultiboost Joint Repair",
+    "why": "Swisse's joint product with its own page on swisse.co.in and Amazon.",
+    "platforms": {
+      "amazon_in": {
+        "url": "https://www.amazon.in/Swisse-Ultiboost-Supplement-Glucosamine-Chondroitin/dp/B08435NGYD",
+        "title_from_exa": "Swisse Joint Repair - Highest Glucosamine & Chondroitin Per Serving (3000mg Glucosamine, 1600mg Chondroitin) for Joint Pain & Cartilage Repair – 60 Tablets",
+        "note": ""
+      },
+      "flipkart": {
+        "url": null,
+        "title_from_exa": null,
+        "note": "Exa found only Swisse fish oil, calcium and vitamin D3 on Flipkart"
+      },
+      "tata_1mg": {
+        "url": "https://www.1mg.com/otc/swisse-ultiboost-glucosamine-sulfate-tablet-otc894112",
+        "title_from_exa": "Swisse Ultiboost Glucosamine Sulfate+ Tablet",
+        "note": "different SKU (Glucosamine Sulfate+)"
+      },
+      "brand_website": {
+        "url": "https://swisse.co.in/products/swisse-joint-repair",
+        "title_from_exa": "Swisse Joint Repair",
+        "note": ""
+      }
+    }
+  },
+  "15": {
+    "brand": "Apollo Life",
+    "flagship": "Apollo Life Joint Health (New Formula) Tablets",
+    "why": "Apollo's own joint product; Exa found it only on apollopharmacy.in.",
+    "platforms": {
+      "amazon_in": {
+        "url": null,
+        "title_from_exa": null,
+        "note": "Exa found only Apollo Life turmeric, fish oil, multivitamin and gel"
+      },
+      "flipkart": {
+        "url": null,
+        "title_from_exa": null,
+        "note": "Exa found no Apollo Life joint tablet"
+      },
+      "tata_1mg": {
+        "url": null,
+        "title_from_exa": null,
+        "note": "Exa found no Apollo Life joint tablet"
+      },
+      "brand_website": {
+        "url": "https://www.apollopharmacy.in/otc/apollo-life-joint-health-new-formula-tablets-30-s",
+        "title_from_exa": "Buy Apollo Pharmacy Joint Health New Formula, 30 Tablets | 19 Minutes Delivery | Apollo Pharmacy",
+        "note": "Apollo Pharmacy page (Apollo Life is its private label)"
+      }
+    }
+  },
+  "17": {
+    "brand": "Himalaya Wellness",
+    "flagship": "Himalaya Shallaki Bone & Joint Wellness Tablet",
+    "why": "Himalaya's joint SKU listed on Amazon, Flipkart, 1mg and himalayawellness.in.",
+    "platforms": {
+      "amazon_in": {
+        "url": "https://www.amazon.in/Himalaya-Wellness-Herbs-Shallaki-Joint/dp/B006FE0LO0",
+        "title_from_exa": "Himalaya Shallaki | Pain and inflammation | Tablets 60s | Bone and Joint Wellness",
+        "note": ""
+      },
+      "flipkart": {
+        "url": "https://www.flipkart.com/himalaya/p/itmf6bzrzashfggk",
+        "title_from_exa": "HIMALAYA Shallaki Price in India - Buy HIMALAYA Shallaki online at Flipkart.com",
+        "note": ""
+      },
+      "tata_1mg": {
+        "url": "https://www.1mg.com/otc/himalaya-wellness-pure-herbs-shallaki-bone-joint-wellness-tablet-reduces-pain-inflammation-otc120283",
+        "title_from_exa": "Himalaya Wellness Pure Herbs Shallaki Bone & Joint Wellness Tablet | Reduces Pain & Inflammation",
+        "note": ""
+      },
+      "brand_website": {
+        "url": "https://himalayawellness.in/products/shallaki",
+        "title_from_exa": "Shallaki",
+        "note": ""
+      }
+    }
+  },
+  "18": {
+    "brand": "Abbott - Durajoint",
+    "flagship": "Durajoint Plus Capsule",
+    "why": "OTC joint capsule on 1mg; the other Durajoint listings are prescription tablets.",
+    "platforms": {
+      "amazon_in": {
+        "url": null,
+        "title_from_exa": null,
+        "note": "Exa found no Durajoint on Amazon"
+      },
+      "flipkart": {
+        "url": null,
+        "title_from_exa": null,
+        "note": "Exa found no Durajoint on Flipkart"
+      },
+      "tata_1mg": {
+        "url": "https://www.1mg.com/otc/durajoint-plus-capsule-gluten-free-otc776870",
+        "title_from_exa": "Durajoint Plus Capsule Gluten Free",
+        "note": ""
+      },
+      "brand_website": {
+        "url": null,
+        "title_from_exa": null,
+        "note": "abbott.in has no Durajoint page in Exa results"
+      }
+    }
+  },
+  "19": {
+    "brand": "Dr. Reddy's - Cartilox",
+    "flagship": "Cartilox Sachet",
+    "why": "Dr. Reddy's main Cartilox listing on 1mg.",
+    "platforms": {
+      "amazon_in": {
+        "url": null,
+        "title_from_exa": null,
+        "note": "Exa found no Cartilox on Amazon"
+      },
+      "flipkart": {
+        "url": null,
+        "title_from_exa": null,
+        "note": "Exa found no Cartilox on Flipkart"
+      },
+      "tata_1mg": {
+        "url": "https://www.1mg.com/otc/cartilox-sachet-for-joint-health-otc341816",
+        "title_from_exa": "Cartilox Sachet for Joint Health",
+        "note": ""
+      },
+      "brand_website": {
+        "url": null,
+        "title_from_exa": null,
+        "note": "drreddys.com has no Cartilox page in Exa results"
+      }
+    }
+  },
+  "20": {
+    "brand": "Sundyota Numandis - Clagen",
+    "flagship": "Clagen Capsule",
+    "why": "Only Clagen product found; on Amazon and 1mg.",
+    "platforms": {
+      "amazon_in": {
+        "url": "https://www.amazon.in/Clagen-Strip-of-10-Capsules/dp/B09ZDLDBT7",
+        "title_from_exa": "Clagen - Strip of 10 Capsules",
+        "note": ""
+      },
+      "flipkart": {
+        "url": null,
+        "title_from_exa": null,
+        "note": "Exa found no Clagen on Flipkart"
+      },
+      "tata_1mg": {
+        "url": "https://www.1mg.com/otc/clagen-capsule-gluten-free-otc911501",
+        "title_from_exa": "Clagen Capsule Gluten Free",
+        "note": ""
+      },
+      "brand_website": {
+        "url": null,
+        "title_from_exa": null,
+        "note": "no Sundyota Clagen page found"
+      }
+    }
+  },
+  "21": {
+    "brand": "Zuventus - Afpin CL",
+    "flagship": "Afpin-CL Capsule",
+    "why": "Zuventus's Afpin CL; on Amazon, 1mg and zuventus.com.",
+    "platforms": {
+      "amazon_in": {
+        "url": "https://www.amazon.in/Afpin-CL-Strip-of-10-Capsules/dp/B09ZDFYSS9",
+        "title_from_exa": "Afpin-CL - Strip of 10 Capsules - Boswellia serrata extract, Curcumin, ...",
+        "note": ""
+      },
+      "flipkart": {
+        "url": null,
+        "title_from_exa": null,
+        "note": "Exa found no Afpin CL on Flipkart"
+      },
+      "tata_1mg": {
+        "url": "https://www.1mg.com/otc/afpin-cl-capsule-otc389012",
+        "title_from_exa": "Afpin-CL Capsule",
+        "note": ""
+      },
+      "brand_website": {
+        "url": "https://www.zuventus.com/products/afpin-cl",
+        "title_from_exa": "Afpin Cl | Zuventus",
+        "note": ""
+      }
+    }
+  },
+  "22": {
+    "brand": "MRL Pharma - Cartioflex",
+    "flagship": "Cartioflex Tablet",
+    "why": "Base Cartioflex product on 1mg (Cartioflex Forte is the stronger variant).",
+    "platforms": {
+      "amazon_in": {
+        "url": null,
+        "title_from_exa": null,
+        "note": "Exa found no Cartioflex on Amazon"
+      },
+      "flipkart": {
+        "url": null,
+        "title_from_exa": null,
+        "note": "Exa found no Cartioflex on Flipkart"
+      },
+      "tata_1mg": {
+        "url": "https://www.1mg.com/otc/cartioflex-tablet-otc709670",
+        "title_from_exa": "Cartioflex Tablet",
+        "note": ""
+      },
+      "brand_website": {
+        "url": null,
+        "title_from_exa": null,
+        "note": "no MRL Pharma Cartioflex page found; only pharmacy retailers"
+      }
+    }
+  },
+  "24": {
+    "brand": "Organic India",
+    "flagship": "Organic India Flexibility Capsules",
+    "why": "Organic India's joint product; on Amazon, Flipkart, 1mg and its site.",
+    "platforms": {
+      "amazon_in": {
+        "url": "https://www.amazon.in/Organic-India-Flexibility-60-Capsules/dp/B074N7X91F",
+        "title_from_exa": "A TATA Product - Organic India Flexibility Capsules, 60 Capsules, Supports Joint Comfort & Mobility, Ayurvedic Joint Care Formula, Certified Organic, No Added Fillers or Chemicals",
+        "note": ""
+      },
+      "flipkart": {
+        "url": "https://www.flipkart.com/organic-india-flexibility-60-capsules-bottle/product-reviews/itmeb30ab2f9eba4?lid=LSTVSLF8ABU8NEGDPNE2QJ2LD&marketplace=FLIPKART&pid=VSLF8ABU8NEGDPNE",
+        "title_from_exa": "Organic India Flexibility 60 Capsules Bottle Reviews: Latest Review of Organic India Flexibility 60 Capsules Bottle | Price in India | Flipkart.com",
+        "note": "review page URL from Exa"
+      },
+      "tata_1mg": {
+        "url": "https://www.1mg.com/otc/organic-india-flexibility-veg-capsule-relieves-joint-pain-otc558886",
+        "title_from_exa": "Organic India Flexibility Veg Capsule | Relieves Joint Pain",
+        "note": ""
+      },
+      "brand_website": {
+        "url": "https://organicindia.com/products/flexibility-180-cap",
+        "title_from_exa": "Flexibility Capsules for Joint Health & Mobility – Organic India",
+        "note": "180-capsule pack; Amazon pick is 60"
+      }
+    }
+  },
+  "25": {
+    "brand": "Amway Nutrilite",
+    "flagship": "Amway Nutrilite Glucosamine HCl with Boswellia",
+    "why": "Nutrilite's joint product on Amazon, Flipkart and amway.in.",
+    "platforms": {
+      "amazon_in": {
+        "url": "https://www.amazon.in/Amway-Nutrilite-Glucosamine-Hcl-Boswellia/dp/B00PA4G7SU",
+        "title_from_exa": "Amway Nutrilite Glucosamine Hcl with Boswellia - 120 Capsules",
+        "note": ""
+      },
+      "flipkart": {
+        "url": "https://www.flipkart.com/amway-nutrilite-glucosamine-hcl-boswellia-120n-tablets/product-reviews/itmev5huutnumjez?pid=VSLEV5HU3GNZUTGA",
+        "title_from_exa": "Amway Nutrilite Glucosamine Hcl Boswellia 120n Tablets Reviews: Latest Review of Amway Nutrilite Glucosamine Hcl Boswellia 120n Tablets | Price in India | Flipkart.com",
+        "note": "review page URL from Exa"
+      },
+      "tata_1mg": {
+        "url": null,
+        "title_from_exa": null,
+        "note": "Exa found no Nutrilite on 1mg"
+      },
+      "brand_website": {
+        "url": "https://www.amway.in/nutrilite-glucosamine-hcl-with-boswellia/p/329865ID",
+        "title_from_exa": "Joint Health Supplement | Glucosamine Supplement",
+        "note": ""
+      }
+    }
+  }
+}

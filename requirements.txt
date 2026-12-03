@@ -1,0 +1,11 @@
+exa-py
+tinyfish
+browserbase
+pydantic
+python-dotenv
+pandas
+openpyxl
+playwright
+apify-client
+yt-dlp
+requests
